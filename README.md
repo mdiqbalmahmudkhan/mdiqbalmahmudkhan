@@ -1,4 +1,4 @@
-# Hi, I'm Md. Iqbal Mahmud Khan 👋
+# Hi, I'm Md. Iqbal Mahmud Khan
 
 ### 📊 Data Analyst | B.Sc. in Statistics
 
